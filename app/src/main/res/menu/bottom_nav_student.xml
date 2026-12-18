@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/navHome" android:title="@string/tab_home" android:icon="@drawable/ic_home" />
+    <item android:id="@+id/navCourses" android:title="@string/tab_courses" android:icon="@drawable/ic_nav_book" />
+    <item android:id="@+id/navPlanning" android:title="@string/tab_planning" android:icon="@drawable/ic_calendar" />
+    <item android:id="@+id/navGrades" android:title="@string/tab_grades" android:icon="@drawable/ic_nav_star" />
+    <item android:id="@+id/navMessages" android:title="@string/tab_messages" android:icon="@drawable/ic_nav_message" />
+</menu>

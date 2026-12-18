@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fond arrondi doux (pastille de note, tuiles) ; teinte via backgroundTint -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <corners android:radius="12dp" />
+    <solid android:color="@color/campus_surface_variant" />
+</shape>

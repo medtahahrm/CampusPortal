@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Marque -->
+    <color name="campus_primary">#4F46E5</color>
+    <color name="campus_primary_dark">#3730A3</color>
+    <color name="campus_primary_light">#E0E7FF</color>
+    <color name="campus_on_primary_container">#1E1B4B</color>
+    <color name="campus_secondary">#06B6D4</color>
+    <color name="campus_accent">#7C3AED</color>
+
+    <!-- Dégradé d'en-tête -->
+    <color name="gradient_start">#4F46E5</color>
+    <color name="gradient_mid">#6D28D9</color>
+    <color name="gradient_end">#9333EA</color>
+
+    <!-- Surfaces -->
+    <color name="campus_background">#F5F6FB</color>
+    <color name="campus_surface">#FFFFFF</color>
+    <color name="campus_surface_variant">#EEF0FA</color>
+    <color name="campus_on_surface">#1F2330</color>
+    <color name="campus_text_secondary">#6B7280</color>
+    <color name="campus_divider">#E5E7EB</color>
+
+    <!-- Notes -->
+    <color name="grade_good">#16A34A</color>
+    <color name="grade_mid">#D97706</color>
+    <color name="grade_bad">#DC2626</color>
+    <color name="grade_good_bg">#DCFCE7</color>
+    <color name="grade_mid_bg">#FEF3C7</color>
+    <color name="grade_bad_bg">#FEE2E2</color>
+
+    <!-- Couleurs des cours (attribuées selon l'identifiant) -->
+    <color name="course_1">#4F46E5</color>
+    <color name="course_2">#0891B2</color>
+    <color name="course_3">#DB2777</color>
+    <color name="course_4">#EA580C</color>
+    <color name="course_5">#059669</color>
+    <color name="course_6">#7C3AED</color>
+
+    <color name="white">#FFFFFF</color>
+    <color name="white_80">#CCFFFFFF</color>
+    <color name="white_20">#33FFFFFF</color>
+    <color name="white_10">#1AFFFFFF</color>
+</resources>

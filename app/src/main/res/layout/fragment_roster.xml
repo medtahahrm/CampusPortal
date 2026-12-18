@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="?android:attr/colorBackground">
+
+    <LinearLayout
+        android:id="@+id/rosterContent"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            style="@style/Text.Campus.Section"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/course_statistics"
+            android:textSize="20sp" />
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            app:cardBackgroundColor="?attr/colorSurface"
+            app:cardCornerRadius="14dp"
+            app:cardElevation="0dp"
+            app:strokeColor="@color/campus_divider"
+            app:strokeWidth="1dp">
+
+            <Spinner
+                android:id="@+id/spinnerRosterCourse"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="48dp"
+                android:paddingHorizontal="8dp" />
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Indicateurs clés -->
+        <com.google.android.material.card.MaterialCardView
+            style="@style/Card.Campus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:baselineAligned="false"
+                android:orientation="horizontal"
+                android:paddingVertical="16dp">
+
+                <LinearLayout style="@style/Campus.KpiColumn">
+                    <TextView android:id="@+id/kpiAverage" style="@style/Campus.KpiValue" />
+                    <TextView style="@style/Campus.KpiLabel" android:text="@string/kpi_average" />
+                </LinearLayout>
+
+                <View style="@style/Campus.KpiDivider" />
+
+                <LinearLayout style="@style/Campus.KpiColumn">
+                    <TextView android:id="@+id/kpiMin" style="@style/Campus.KpiValue" />
+                    <TextView style="@style/Campus.KpiLabel" android:text="@string/kpi_min" />
+                </LinearLayout>
+
+                <View style="@style/Campus.KpiDivider" />
+
+                <LinearLayout style="@style/Campus.KpiColumn">
+                    <TextView android:id="@+id/kpiMax" style="@style/Campus.KpiValue" />
+                    <TextView style="@style/Campus.KpiLabel" android:text="@string/kpi_max" />
+                </LinearLayout>
+
+                <View style="@style/Campus.KpiDivider" />
+
+                <LinearLayout style="@style/Campus.KpiColumn">
+                    <TextView android:id="@+id/kpiPassRate" style="@style/Campus.KpiValue" />
+                    <TextView style="@style/Campus.KpiLabel" android:text="@string/kpi_pass_rate" />
+                </LinearLayout>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Répartition -->
+        <com.google.android.material.card.MaterialCardView
+            style="@style/Card.Campus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="18dp">
+
+                <TextView
+                    style="@style/Text.Campus.Section"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/grade_distribution" />
+
+                <TextView
+                    style="@style/Text.Campus.Caption"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:text="@string/grade_distribution_hint" />
+
+                <com.example.campusportal.ui.BarChartView
+                    android:id="@+id/chartDistribution"
+                    android:layout_width="match_parent"
+                    android:layout_height="190dp"
+                    android:layout_marginTop="12dp" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Liste des notes -->
+        <TextView
+            android:id="@+id/tvRosterListTitle"
+            style="@style/Text.Campus.Section"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp" />
+
+        <TextView
+            style="@style/Text.Campus.Caption"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="6dp"
+            android:text="@string/swipe_to_delete_hint" />
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/recyclerRoster"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layoutAnimation="@anim/layout_list"
+                android:nestedScrollingEnabled="false" />
+
+            <include
+                android:id="@+id/emptyRoster"
+                layout="@layout/view_empty_state" />
+        </FrameLayout>
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

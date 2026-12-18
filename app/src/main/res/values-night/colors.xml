@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="campus_primary_light">#2E2A6B</color>
+    <color name="campus_on_primary_container">#E0E7FF</color>
+
+    <color name="campus_background">#111218</color>
+    <color name="campus_surface">#1B1D26</color>
+    <color name="campus_surface_variant">#252836</color>
+    <color name="campus_on_surface">#F4F5FA</color>
+    <color name="campus_text_secondary">#9CA3AF</color>
+    <color name="campus_divider">#2D2F3A</color>
+
+    <color name="grade_good_bg">#123524</color>
+    <color name="grade_mid_bg">#3A2A0B</color>
+    <color name="grade_bad_bg">#3B1517</color>
+</resources>

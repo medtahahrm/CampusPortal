@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/navPublish" android:title="@string/nav_teacher_publish" android:icon="@drawable/ic_nav_plus" />
+    <item android:id="@+id/navEnterGrade" android:title="@string/nav_teacher_grade" android:icon="@drawable/ic_nav_pencil" />
+    <item android:id="@+id/navStudents" android:title="@string/tab_students" android:icon="@drawable/ic_nav_people" />
+    <item android:id="@+id/navPlanning" android:title="@string/tab_planning" android:icon="@drawable/ic_calendar" />
+    <item android:id="@+id/navRoster" android:title="@string/nav_teacher_stats" android:icon="@drawable/ic_chart" />
+</menu>

@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.CampusPortal" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/campus_primary</item>
+        <item name="colorPrimaryVariant">@color/campus_primary_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorPrimaryContainer">@color/campus_primary_light</item>
+        <item name="colorOnPrimaryContainer">@color/campus_on_primary_container</item>
+        <item name="colorSecondary">@color/campus_secondary</item>
+        <item name="colorTertiary">@color/campus_accent</item>
+        <item name="colorSurface">@color/campus_surface</item>
+        <item name="colorOnSurface">@color/campus_on_surface</item>
+        <item name="colorSurfaceVariant">@color/campus_surface_variant</item>
+        <item name="colorOnSurfaceVariant">@color/campus_text_secondary</item>
+        <item name="colorOutline">@color/campus_divider</item>
+        <item name="android:colorBackground">@color/campus_background</item>
+        <item name="android:statusBarColor">@color/gradient_start</item>
+        <item name="android:navigationBarColor">@color/campus_surface</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <!-- Surfaces nettes (pas de teinte violette automatique sur les cartes élevées) -->
+        <item name="elevationOverlayEnabled">false</item>
+
+        <!-- Composants -->
+        <item name="materialButtonStyle">@style/Widget.Campus.Button</item>
+        <item name="bottomNavigationStyle">@style/Widget.Campus.BottomNavigation</item>
+        <item name="textInputStyle">@style/Widget.Campus.TextInput</item>
+        <item name="snackbarStyle">@style/Widget.Campus.Snackbar</item>
+        <item name="shapeAppearanceCornerSmall">@style/Shape.Campus.Small</item>
+        <item name="shapeAppearanceCornerMedium">@style/Shape.Campus.Medium</item>
+        <item name="shapeAppearanceCornerLarge">@style/Shape.Campus.Large</item>
+    </style>
+
+    <!-- Écran de démarrage (Android 12+ natif, rétro-compatible via core-splashscreen) -->
+    <style name="Theme.CampusPortal.Starting" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/gradient_start</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_splash_logo</item>
+        <item name="windowSplashScreenAnimationDuration">600</item>
+        <item name="postSplashScreenTheme">@style/Theme.CampusPortal</item>
+    </style>
+
+    <style name="Shape.Campus.Small" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">10dp</item>
+    </style>
+    <style name="Shape.Campus.Medium" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">16dp</item>
+    </style>
+    <style name="Shape.Campus.Large" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">24dp</item>
+    </style>
+
+    <style name="Widget.Campus.Button" parent="Widget.Material3.Button">
+        <item name="cornerRadius">14dp</item>
+        <item name="android:minHeight">52dp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">0.02</item>
+    </style>
+
+    <style name="Widget.Campus.BottomNavigation" parent="Widget.Material3.BottomNavigationView">
+        <item name="backgroundTint">@color/campus_surface</item>
+        <item name="itemIconTint">@color/bottom_nav_item</item>
+        <item name="itemTextColor">@color/bottom_nav_item</item>
+        <item name="itemActiveIndicatorStyle">@style/Widget.Campus.NavIndicator</item>
+        <item name="labelVisibilityMode">labeled</item>
+        <item name="elevation">12dp</item>
+    </style>
+
+    <style name="Widget.Campus.NavIndicator" parent="Widget.Material3.BottomNavigationView.ActiveIndicator">
+        <item name="android:color">@color/campus_primary_light</item>
+    </style>
+
+    <style name="Widget.Campus.TextInput" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+        <item name="boxCornerRadiusTopStart">14dp</item>
+        <item name="boxCornerRadiusTopEnd">14dp</item>
+        <item name="boxCornerRadiusBottomStart">14dp</item>
+        <item name="boxCornerRadiusBottomEnd">14dp</item>
+    </style>
+
+    <style name="Widget.Campus.Snackbar" parent="Widget.Material3.Snackbar">
+        <item name="shapeAppearance">@style/Shape.Campus.Small</item>
+    </style>
+
+    <!-- Icônes (menu ⋮, flèche) en blanc sur la barre colorée -->
+    <style name="ThemeOverlay.Campus.Toolbar" parent="">
+        <item name="colorControlNormal">@color/white</item>
+        <item name="colorOnSurfaceVariant">@color/white</item>
+        <item name="colorOnSurface">@color/white</item>
+    </style>
+
+    <style name="Toolbar.Campus" parent="Widget.Material3.Toolbar">
+        <item name="titleTextColor">@color/white</item>
+        <item name="subtitleTextColor">@color/white_80</item>
+        <item name="android:background">@drawable/bg_header_gradient</item>
+        <item name="android:theme">@style/ThemeOverlay.Campus.Toolbar</item>
+        <item name="popupTheme">@style/Theme.CampusPortal</item>
+    </style>
+
+    <!-- Textes -->
+    <style name="Text.Campus.Section" parent="">
+        <item name="android:textSize">17sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">?attr/colorOnSurface</item>
+    </style>
+    <style name="Text.Campus.Caption" parent="">
+        <item name="android:textSize">12sp</item>
+        <item name="android:textColor">@color/campus_text_secondary</item>
+    </style>
+    <style name="Text.Campus.StatValue" parent="">
+        <item name="android:textSize">22sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">?attr/colorOnSurface</item>
+    </style>
+
+    <!-- Indicateurs (KPI) -->
+    <style name="Campus.KpiColumn" parent="">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:gravity">center</item>
+        <item name="android:orientation">vertical</item>
+    </style>
+    <style name="Campus.KpiValue" parent="">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:text">-</item>
+        <item name="android:textSize">20sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">?attr/colorOnSurface</item>
+    </style>
+    <style name="Campus.KpiLabel" parent="">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">2dp</item>
+        <item name="android:textSize">11sp</item>
+        <item name="android:textColor">@color/campus_text_secondary</item>
+    </style>
+    <style name="Campus.KpiDivider" parent="">
+        <item name="android:layout_width">1dp</item>
+        <item name="android:layout_height">36dp</item>
+        <item name="android:layout_gravity">center_vertical</item>
+        <item name="android:background">@color/campus_divider</item>
+    </style>
+
+    <!-- Carte standard -->
+    <style name="Card.Campus" parent="Widget.Material3.CardView.Elevated">
+        <item name="cardCornerRadius">18dp</item>
+        <item name="cardElevation">2dp</item>
+        <item name="cardBackgroundColor">?attr/colorSurface</item>
+        <item name="rippleColor">@color/campus_primary_light</item>
+    </style>
+</resources>

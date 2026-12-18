@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="user_roles">
+        <item>Étudiant</item>
+        <item>Enseignant</item>
+    </string-array>
+    <string-array name="semesters">
+        <item>S1</item>
+        <item>S2</item>
+        <item>S3</item>
+        <item>S4</item>
+        <item>S5</item>
+        <item>S6</item>
+    </string-array>
+    <string-array name="message_types">
+        <item>Information</item>
+        <item>Avertissement</item>
+    </string-array>
+</resources>
