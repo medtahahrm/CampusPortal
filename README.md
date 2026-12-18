@@ -22,7 +22,7 @@ The interface is in French.
 - Messages with teachers, including read receipts
 
 **Teachers**
-- Publish courses, announcements and assignments, with file attachments
+- Publish courses and announcements, with file attachments, and assignments
 - Enter grades and see course statistics: average, minimum, maximum, pass rate and distribution
 - Take attendance from the timetable
 - Student profiles with grades, attendance and direct messages
@@ -33,6 +33,14 @@ The interface is in French.
 **Everyone**
 - Light, dark or system theme
 - Optional lock with fingerprint or device code
+
+## Documentation
+
+- [Technical report](docs/CampusPortal_Report.pdf) (PDF)
+- [Presentation](docs/CampusPortal_Presentation.pptx) (PowerPoint)
+- Diagrams: [architecture](docs/diagrams/architecture.png), [screens by role](docs/diagrams/screens.png), [database](docs/diagrams/database.png), [login](docs/diagrams/login_flow.png), [publishing](docs/diagrams/publish_flow.png)
+
+![Main parts of the app](docs/diagrams/architecture.png)
 
 ## Security
 
